@@ -1,0 +1,12 @@
+{
+  "vaultRoot": "/path/to/knowledge",
+  "projects": {
+    "sample-app": {
+      "repository": "/path/to/sample-app",
+      "contextFiles": [
+        "Projects/sample-app/Overview.md",
+        "Projects/sample-app/Decisions.md"
+      ]
+    }
+  }
+}
